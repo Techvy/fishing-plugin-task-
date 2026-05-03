@@ -1,0 +1,49 @@
+# PristineFish main configuration — reload with /fish reload (admin).
+
+storage:
+  # mysql | sqlite
+  type: sqlite
+  sqlite:
+    file: '{plugin-folder}/database.sqlite'
+    table-prefix: pristinefish_
+  mysql:
+    host: localhost
+    port: 3306
+    database: pristinefish
+    username: minecraft
+    password: change-me
+    use-ssl: false
+    table-prefix: pristinefish_
+    pool-size: 3
+
+localization:
+  messages-file: messages.yml
+
+registration:
+  # Files under the plugin data folder containing fish-types and bait definitions (YAML).
+  fish-type-files:
+    - fish-types.yml
+  bait-files:
+    - baits.yml
+
+fishing:
+  # Vanilla materials that indicate a vanilla "fish-category" loot roll (replaced while keeping junk/treasure drops intact).
+  materials-to-replace:
+    - COD
+    - COOKED_COD
+    - SALMON
+    - COOKED_SALMON
+    - TROPICAL_FISH
+    - PUFFERFISH
+    # Occasionally vanilla places a stick as junk; uncomment to also replace low-value filler if desired.
+    # - STICK
+  bait:
+    attach-hint-interval-ticks: 30
+    # Multiplier clamp for catch-speed (applied to bobber timers). Higher = slower cap.
+    min-catch-speed-factor: 0.35
+
+gui:
+  history:
+    rows: 6
+    title-history: ':offset_-8:<gradient:#62c5ff:#7af5c9>PristineFish</gradient> <gray>»</gray> <white>History</white>'
+    title-index: ':offset_-8:<gradient:#ffce62:#ffa07a>PristineFish</gradient> <gray>»</gray> <white>Species index</white>'

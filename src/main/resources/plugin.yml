@@ -1,0 +1,15 @@
+name: PristineFish
+main: com.pristinefish.PristineFishPlugin
+version: ${project.version}
+api-version: '1.21'
+description: Enhanced fishing with configurable fish, baits, and history.
+authors: [ PristineFish ]
+website: https://github.com/pristinefish/
+
+permissions:
+  pristinefish.history:
+    description: Open personal fish history.
+    default: true
+  pristinefish.admin:
+    description: Admin fish commands (reload, get, index).
+    default: op

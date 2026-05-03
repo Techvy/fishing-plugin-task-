@@ -1,0 +1,38 @@
+# Bait catalogue — drag a bait stack onto your fishing rod in any inventory GUI.
+
+variants:
+  river_midge:
+    display-name: ':offset_-8:<gray>River</gray> <yellow>Midge Cluster</yellow>'
+    material: GLOWSTONE_DUST
+    custom-model-data: 92001
+    lore:
+      - ':offset_-8:<dark_gray>For patient anglers working gentle streams.'
+    uses: 12
+    catch-speed-multiplier: 0.82
+    luck-bonus-flat: 0.35
+
+  cobalt_chum:
+    display-name: ':offset_-8:<aqua>Cobalt</aqua> <white>Brine Bomb</white>'
+    material: PRISMARINE_CRYSTALS
+    custom-model-data: 92002
+    lore:
+      - ':offset_-8:<dark_gray>Carries saline crystals that coax pelagic feeders.'
+      - ':offset_-8:<green>Opens UNCOMMON rarity and above.'
+    uses: 8
+    catch-speed-multiplier: 0.9
+    luck-bonus-flat: 0.8
+    eligible-rarities:
+      - UNCOMMON
+      - RARE
+      - EPIC
+      - MYTHIC
+
+  storm_lure:
+    display-name: ':offset_-8:<light_purple>Stormthread</light_purple> <dark_purple>Sinker</dark_purple>'
+    material: AMETHYST_SHARD
+    custom-model-data: 92003
+    lore:
+      - ':offset_-8:<dark_gray>Channels electric charge for faster strikes.'
+    uses: 6
+    catch-speed-multiplier: 0.65
+    luck-bonus-flat: 1.2

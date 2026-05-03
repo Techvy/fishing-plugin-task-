@@ -1,0 +1,21 @@
+# MiniMessage fragments. Prefix is prepended unless a key starts with "raw."
+
+prefix: '<gradient:#5ad7ff:#9ef2ff>PristineFish</gradient> <dark_gray>|</dark_gray> '
+no-permission: '<prefix><red>You do not have permission.</red>'
+not-player: '<prefix><red>Players only.</red>'
+reload-done: '<prefix><green>Reload complete.</green>'
+reload-database-fallback: '<prefix><yellow>Config reloaded but database reconnect failed.</yellow>'
+unknown-fish: '<prefix><red>Unknown fish type <white><fish></white>.</red>'
+unknown-bait-item: '<prefix><yellow>Unable to recognise that bait configuration.</yellow>'
+given-fish: '<prefix><green>Gave <count>x <fish></fish>.</green>'
+fish-attached-actionbar: ':offset_-8:<aqua>Rigged bait:</aqua> <white>{name}</white> <dark_gray>|</dark_gray> <gray>{uses} casts left'
+fish-attached-chat: ':offset_-8:<prefix><green>Bait seated on rod <gray>({uses} casts)</gray></green>'
+inventory-full: ':offset_-8:<prefix><red>Inventory full.</red>'
+history-empty: ':offset_-8:<prefix><gray>No catches recorded yet.</gray>'
+history-opening: ':offset_-8:<prefix><gray>Loading history…'
+
+item-lore:
+  - ':offset_-8:<gray>Vital telemetry</gray>'
+  - '<dark_gray>|</dark_gray> <yellow>Mass</yellow><gray>: <white>{weight}<gray> kg'
+  - '<dark_gray>|</dark_gray> <yellow>Fork length</yellow><gray>: <white>{length}<gray> cm'
+  - '<dark_gray>|</dark_gray> <yellow>Rarity</yellow><gray>: <gradient:#ffd28a:#ff9dcf>{rarity}</gradient>'

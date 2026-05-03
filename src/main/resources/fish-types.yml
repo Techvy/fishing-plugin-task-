@@ -1,0 +1,103 @@
+# Defines custom fish IDs. Reload with /fish reload.
+
+order:
+  COMMON: 0
+  UNCOMMON: 1
+  RARE: 2
+  EPIC: 3
+  MYTHIC: 4
+
+species:
+  brook_glitterscale:
+    display-name: '<gradient:#7af5c9:#8af7ff>Brook Glitterscale</gradient>'
+    material: COD
+    custom-model-data: 91001
+    rarity: COMMON
+    base-weight: 24
+    weight-kg:
+      min: 0.18
+      max: 0.95
+    length-cm:
+      min: 18
+      max: 36
+    conditions:
+      - type: biome
+        biomes:
+          - minecraft:river
+
+  cobalt_depthfin:
+    display-name: '<gradient:#5588ff:#aaddff>Cobalt Depthfin</gradient>'
+    material: SALMON
+    custom-model-data: 91002
+    rarity: UNCOMMON
+    base-weight: 14
+    weight-kg:
+      min: 0.6
+      max: 2.4
+    length-cm:
+      min: 32
+      max: 60
+    conditions:
+      - type: biome
+        biomes:
+          - minecraft:ocean
+          - minecraft:warm_ocean
+
+  stormribbon_eel:
+    display-name: '<gradient:#b56bff:#fde7ff>Stormribbon Eel</gradient>'
+    material: COD
+    custom-model-data: 91003
+    rarity: RARE
+    base-weight: 8
+    weight-kg:
+      min: 1.8
+      max: 4.9
+    length-cm:
+      min: 78
+      max: 120
+    conditions:
+      - type: weather
+        any-of:
+          - thunder
+          - rain
+
+  duskfire_koi:
+    display-name: '<gradient:#ff9f43:#ffb142>Duskfire Koi</gradient>'
+    material: TROPICAL_FISH
+    custom-model-data: 91004
+    rarity: EPIC
+    base-weight: 4
+    weight-kg:
+      min: 0.9
+      max: 2.9
+    length-cm:
+      min: 25
+      max: 38
+    conditions:
+      - type: time_ticks
+        min-inclusive: 12000
+        max-inclusive: 23000
+
+  aurora_manifest:
+    display-name: '<gradient:#ffd700:#ffb7c5>Aurora Manifest</gradient>'
+    material: PUFFERFISH
+    custom-model-data: 91005
+    rarity: MYTHIC
+    base-weight: 1
+    weight-kg:
+      min: 3.8
+      max: 7.9
+    length-cm:
+      min: 95
+      max: 150
+    conditions:
+      - type: biome
+        biomes:
+          - minecraft:frozen_ocean
+      - type: elevation
+        y-min: -25
+        y-max: 45
+      - type: lunar_phase
+        phases:
+          - 0
+          - 4
